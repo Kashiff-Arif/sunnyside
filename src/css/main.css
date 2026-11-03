@@ -1748,10 +1748,13 @@ a:hover {
     opacity: 0;
     visibility: hidden;
     transform: translateY(12px);
-    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+    transition: opacity 0.02s ease, transform 0.02s ease, visibility 0.02s ease;
     text-align: left;
     /* Quiz card */
     /* Pills */ }
+    @media (min-width: 992px) {
+      .header .mega-menu {
+        top: 85%; } }
     .header .mega-menu .mega-inner {
       display: grid;
       grid-template-columns: 2.35fr 1fr 1fr 1.1fr;

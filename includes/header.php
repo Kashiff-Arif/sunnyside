@@ -174,7 +174,7 @@ if (isset($innerPages)) {
             </div>
         </header>
 
-        <script>
+        <!-- <script>
             document.addEventListener('DOMContentLoaded', function () {
             const nav      = document.querySelector('.header nav');
             const item     = nav.querySelector('.has-mega');
@@ -211,4 +211,68 @@ if (isset($innerPages)) {
 
             window.addEventListener('resize', closeMenu);
             });
-        </script>
+        </script> -->
+
+        <!-- <script>
+document.addEventListener('DOMContentLoaded', function () {
+    const nav    = document.querySelector('.header nav');
+    const item   = nav.querySelector('.has-mega');
+    const toggle = item.querySelector('.mega-toggle');
+    const isMobile = () => window.matchMedia('(max-width: 991px)').matches;
+
+    let closeTimer = null;
+
+    function openMenu() {
+        clearTimeout(closeTimer);
+        item.classList.add('is-open');
+        toggle.setAttribute('aria-expanded', 'true');
+        if (isMobile()) nav.classList.add('mega-open');
+    }
+
+    function closeMenu() {
+        clearTimeout(closeTimer);
+        item.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        nav.classList.remove('mega-open');
+    }
+
+    function closeMenuDelayed() {
+        clearTimeout(closeTimer);
+        closeTimer = setTimeout(closeMenu, 150);
+    }
+
+    // ---------- DESKTOP: hover ----------
+    item.addEventListener('mouseenter', function () {
+        if (!isMobile()) openMenu();
+    });
+
+    item.addEventListener('mouseleave', function () {
+        if (!isMobile()) closeMenuDelayed();
+    });
+
+    // ---------- MOBILE: click ----------
+    toggle.addEventListener('click', function (e) {
+        if (!isMobile()) return; 
+        e.stopPropagation();
+        item.classList.contains('is-open') ? closeMenu() : openMenu();
+    });
+
+    document.addEventListener('click', function (e) {
+        if (isMobile() && !item.contains(e.target)) closeMenu();
+    });
+
+    // Keyboard accessibility
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeMenu();
+    });
+
+    item.addEventListener('focusin', function () {
+        if (!isMobile()) openMenu();
+    });
+    item.addEventListener('focusout', function (e) {
+        if (!isMobile() && !item.contains(e.relatedTarget)) closeMenuDelayed();
+    });
+
+    window.addEventListener('resize', closeMenu);
+});
+</script> -->

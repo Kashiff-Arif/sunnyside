@@ -21,12 +21,113 @@ var sunnySide = {
         this.settings = options;
 
         self1 = this;
-
+        this.megaMenu();
         this.utilities();
         this.sliderFunction();
         this.stickyHeader();
         this.configureModal();
     },
+   megaMenu: function () {
+    var $nav = $(".header nav");
+    if (!$nav.length) return;
+
+    var isMobile = function () {
+        return window.matchMedia("(max-width: 991px)").matches;
+    };
+
+    var closeTimer = null;
+
+    function openMega($item) {
+        clearTimeout(closeTimer);
+
+        $(".header .has-mega").not($item).removeClass("is-open")
+            .find(".mega-toggle").attr("aria-expanded", "false");
+
+        $item.addClass("is-open");
+        $item.find(".mega-toggle").attr("aria-expanded", "true");
+
+        if (isMobile()) {
+            $nav.addClass("mega-open");
+        }
+    }
+
+    function closeAllMega() {
+        clearTimeout(closeTimer);
+        $(".header .has-mega").removeClass("is-open");
+        $(".header .mega-toggle").attr("aria-expanded", "false");
+        $nav.removeClass("mega-open");
+    }
+
+    function closeMegaDelayed() {
+        clearTimeout(closeTimer);
+        closeTimer = setTimeout(closeAllMega, 150);
+    }
+
+    // ---------- DESKTOP: hover ----------
+    $(document).on("mouseenter", ".header .has-mega", function () {
+        if (!isMobile()) {
+            openMega($(this));
+        }
+    });
+
+    $(document).on("mouseleave", ".header .has-mega", function () {
+        if (!isMobile()) {
+            closeMegaDelayed();
+        }
+    });
+
+    // ---------- MOBILE: click ----------
+    $(document).on("click", ".header .has-mega .mega-toggle", function (e) {
+
+        if (!isMobile()) return;
+
+        e.preventDefault();
+        e.stopPropagation();
+
+        var $parent = $(this).closest(".has-mega");
+        var isOpen = $parent.hasClass("is-open");
+
+        closeAllMega();
+
+        if (!isOpen) {
+            openMega($parent);
+        }
+    });
+
+    $(document).on("click", function (e) {
+        if (isMobile() && !$(e.target).closest(".has-mega").length) {
+            closeAllMega();
+        }
+    });
+
+    // ---------- KEYBOARD ACCESSIBILITY ----------
+
+    $(document).on("focusin", ".header .has-mega", function () {
+        if (!isMobile()) {
+            openMega($(this));
+        }
+    });
+
+    $(document).on("focusout", ".header .has-mega", function (e) {
+        if (!isMobile() && !$.contains(this, e.relatedTarget)) {
+            closeMegaDelayed();
+        }
+    });
+
+    $(document).on("keydown", function (e) {
+        if (e.key === "Escape" || e.keyCode === 27) {
+            var $openItem = $(".header .has-mega.is-open");
+            if ($openItem.length) {
+                $openItem.find(".mega-toggle").focus();
+                closeAllMega();
+            }
+        }
+    });
+
+    $(window).on("resize", function () {
+        closeAllMega();
+    });
+},
 
     stickyHeader: function () {
         $(window).scroll(function () {
@@ -121,7 +222,7 @@ var sunnySide = {
                 },
             },
         });
-
+ 
         // =========================
         // MEMBERS (GSAP CONTROLLED)
         // =========================
