@@ -6,7 +6,15 @@ include_once "includes/header.php";
 
     <!-- Page Wrapper -->
    <main>
-     <div class="contentWrapper">
+     <div class="contentWrapper"> 
+        <!-- Accouncement -->
+         <div class="accouncement-bar">
+            <div class="container">
+                <span class="dot"></span>
+                A New Chapter in Alcohol Health: Sunnyside launches new GLP-1 + Naltrexone Program 
+                <a class="accouncement-bar__link" href="/blog/sunnyside-glp1"><span class="text-desktop">READ THE ANNOUNCEMENT</span><span class="text-responsive">LEARN MORE</span></a>
+            </div>
+        </div>
         <!-- Hero Section -->
         <section class="hero">
             <div class="container">
@@ -44,10 +52,20 @@ include_once "includes/header.php";
                     </div>
                     <div class="hero__right">
                         <div class="hero__right--image">
-                            <img src="src/images/home/hero-img2.png" alt="Sunnyside alcohol habit change program on a smartphone" loading="lazy">
+                            <img src="src/images/home/cheif-brand.webp" alt="Sunnyside alcohol habit change program on a smartphone" loading="lazy">
                             <!-- For Responsive -->
-                            <img src="src/images/home/hero-img-responsive.webp" alt="Sunnyside alcohol habit change program on a smartphone" class="img-fluid responsive-img d-none" loading="lazy">
+                            <img src="src/images/home/cheif-brand-responsive.webp" alt="Sunnyside alcohol habit change program on a smartphone" class="img-fluid responsive-img d-none" loading="lazy">
+                            
                         </div>
+                         <div class="hero__right--content">
+                            <h2>
+                                <span>Christy Carlson Romano</span><br><span>Sunnyside’s Chief Brand Advocate</span>
+                            </h2>
+                            <div class="button-row">
+                                <a href="#" class="btn btn-white">learn her story</a>
+                            </div>
+                        </div>
+                       
                     </div>
                 </div>
                 <!-- <div class="hero__responsiveDesc">
@@ -72,6 +90,38 @@ include_once "includes/header.php";
                 </div>
             </div>
         </section>
+
+        <!-- Feature Program Section -->
+        <section class="feature-program green">
+            <div class="container">
+                <div class="card">
+                    <div class="row">
+                        <div class="col-left">
+                            <div class="tag">NEW</div>
+                            <h2>Introducing our GLP-1 + Naltrexone Program</h2>
+                            <p>Two medications to help you drink less, combined wth our proven behavior-change support. A new chapter in alcohol care.</p>
+                            <div class="button-row">
+                                <a class="btn btn-primary medium" href="https://app.sunnyside.co/mf/diagnostic/mf_20260521-1">SEE IF YOU QUALIFY</a>
+                                <p>Starts at $199/mo</p>
+                            </div>
+                        </div>
+                        <div class="col-right">
+                            <ul class="feature-list">
+                                <li>Quiets alcohol ‘noise’</li>
+                                <li>Reduces alcohol’s reward</li>
+                                <li>Full support program included</li>
+                                <li><img src="src/images/home/image-69.png" alt=""></li>
+                            </ul>
+                            <div class="image">
+                                <img src="https://www.sunnyside.co/wp-content/uploads/2026/11/program-image-1.png" class="program-image" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
         <!-- App Feature Section -->
         <section class="app-feature">
             <div class="container">
@@ -108,6 +158,37 @@ include_once "includes/header.php";
                             </div>
                         </div>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brand Partnership Section -->
+        <section class="brand-partnership">
+            <div class="container">
+                <div class="sectionHead text-center">
+                    <h2 class="sectionHead__title">Christy’s 10 Years of Sobriety Inspires Us to Do More</h2>
+                    <p>
+                        Christy Carlson Romano is joining Sunnyside as our Chief Brand Advocate to help millions more get the help they need to drink less or quit.
+                    </p>
+                </div>
+                <div class="brand-partnership__wrapper">
+                    <div class="brand-partnership__left">
+                        <figure>
+                            <img src="src/images/home/mobile-mockup.webp" alt="" class="img-fluid" loading="lazy">
+                        </figure>
+                    </div>
+                    <div class="brand-partnership__right">
+                        <figure>
+                            <img src="src/images/home/cheif-brand2.webp" alt="" class="img-fluid" loading="lazy">
+                        </figure>
+                        <h3>
+                            <span>Sunnyside</span><br>
+                            <span>Chief Brand Advocate</span>
+                        </h3>
+                    </div>
+                </div>
+                <div class="button-row text-center">
+                    <a href="#" class="btn btn-primary large">LEARN ABOUT THE PARTNERSHIP</a>
                 </div>
             </div>
         </section>
