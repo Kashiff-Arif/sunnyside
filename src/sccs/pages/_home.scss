@@ -2845,7 +2845,7 @@
                     background-color: #fff;
                     box-shadow: 0px 0px 10.25px 0px #00000040;
                     border-radius: 43px;
-                    font-size:13.22px;
+                    font-size:13px;
                     font-weight:500;
                     color:#000;
                     font-family: $secondary-font;
@@ -2854,9 +2854,22 @@
                     align-items: center;
                     justify-content: center;
                     min-height:32px;
+                    gap:4px;
+                    line-height: 1.1;
+                    span{
+                        display:block;
+                        font-weight:800;
+                        
+                    }
+                    &.hsa-fsa-eligible{
+                        padding-left:8px;
+                        padding-right:8px;
+                        font-size:11px;
+                    }
                     &:last-child{
                         padding-left:8px;
                         padding-right:8px;
+                        font-size:11px;
                     }
                     &:not(:last-child){
                         margin-bottom: 5px;

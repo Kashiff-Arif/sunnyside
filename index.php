@@ -110,7 +110,12 @@ include_once "includes/header.php";
                                 <li>Quiets alcohol ‘noise’</li>
                                 <li>Reduces alcohol’s reward</li>
                                 <li>Full support program included</li>
-                                <li><img src="src/images/home/image-69.png" alt=""></li>
+                                <li class="hsa-fsa-eligible">
+                                    <svg viewBox="0 0 22 22" width="22" height="22" fill="none"><g transform="translate(1.5 0)"><path d="M17.8 10.1a8.8 8.8 0 1 1-4.1-7.5" stroke="#000" stroke-width="1.8" stroke-linecap="round"/><path d="M4.2 10.7l3.5 3.7L17.6 2.1" stroke="#000" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+                                    <div>
+                                        <span>HSA/FSA</span>Eligible
+                                    </div>
+                                </li>
                             </ul>
                             <div class="image">
                                 <img src="https://www.sunnyside.co/wp-content/uploads/2026/11/program-image-1.png" class="program-image" alt="">

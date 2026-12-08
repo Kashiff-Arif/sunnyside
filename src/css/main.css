@@ -4393,7 +4393,7 @@ a:hover {
           background-color: #fff;
           box-shadow: 0px 0px 10.25px 0px #00000040;
           border-radius: 43px;
-          font-size: 13.22px;
+          font-size: 13px;
           font-weight: 500;
           color: #000;
           font-family: "Poppins", sans-serif;
@@ -4401,10 +4401,20 @@ a:hover {
           display: inline-flex;
           align-items: center;
           justify-content: center;
-          min-height: 32px; }
+          min-height: 32px;
+          gap: 4px;
+          line-height: 1.1; }
+          .feature-program .row .col-right .feature-list li span {
+            display: block;
+            font-weight: 800; }
+          .feature-program .row .col-right .feature-list li.hsa-fsa-eligible {
+            padding-left: 8px;
+            padding-right: 8px;
+            font-size: 11px; }
           .feature-program .row .col-right .feature-list li:last-child {
             padding-left: 8px;
-            padding-right: 8px; }
+            padding-right: 8px;
+            font-size: 11px; }
           .feature-program .row .col-right .feature-list li:not(:last-child) {
             margin-bottom: 5px; }
   @media screen and (max-width: 1500px) {
